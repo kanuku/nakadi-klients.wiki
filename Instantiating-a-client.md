@@ -1,4 +1,4 @@
-##### How to instantiate the scala Client
+###### How to instantiate the scala Client
 ```scala
 package io.nakadi-test.client
 import org.zalando.nakadi.client.ClientBuilder
@@ -13,7 +13,7 @@ import org.zalando.nakadi.client.ClientBuilder
 ```
 
 
-##### How to instantiate the Java Client
+###### How to instantiate the Java Client
 ```java
 package io.nakadi-test.client;
 import org.zalando.nakadi.client.ClientBuilder;
