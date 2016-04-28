@@ -1,5 +1,10 @@
 ##### How to instantiate the scala Client
 ```scala
+package io.nakadi-test.client
+import org.zalando.nakadi.client.ClientBuilder
+...
+...
+...
   val a = ClientBuilder()
     .withHost("nakadi-sandbox.nakadi-test.io")
     .withSecuredConnection(true) //s
@@ -10,6 +15,11 @@
 
 ##### How to instantiate the Java Client
 ```java
+package io.nakadi-test.client;
+import org.zalando.nakadi.client.ClientBuilder;
+...
+...
+...
  Client client = new ClientBuilder()//
 	.withHost("nakadi-sandbox.nakadi-test.io")//
 	.withSecuredConnection(true) // s
