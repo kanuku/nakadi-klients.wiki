@@ -1,1 +1,14 @@
-Welcome
+The new nakadi-client, based on the [NEW API](https://github.com/zalando/nakadi/blob/nakadi-jvm/api/nakadi-event-bus-api.yaml) has been implemented to handle the communication for with the Nakadi appliance.
+
+###### What does the current Nakadi Client already supports?
+ - [x] HTTPS connection with Nakadi Appliance
+ - [x] Handles Serialization and Deserialization of Events
+ - [x] Creation of custom EventTypes with its own json-schema using the Java and or Scala API
+ - [x] Publishing of Events using the Java and or Scala API
+ - [x] **Can stream Events using the Scala API**
+ - [ ] Can stream Events using the Java API
+ - [ ] 
+ - [ ] 
+ - [ ] 
+ - [ ] 
+ - [ ] 
