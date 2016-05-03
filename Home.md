@@ -5,8 +5,8 @@ The new nakadi-client, based on the [NEW API](https://github.com/zalando/nakadi/
  - [x] Handles Serialization and Deserialization of Events
  - [x] Creation of custom EventTypes with its own json-schema using the Java and or Scala API
  - [x] Publishing of Events using the Java and or Scala API
- - [x] **Can stream Events using the Scala API**
- - [ ] Can stream Events using the Java API
+ - [x] Can stream Events using the Scala API
+ - [ ] **Can stream Events using the Java API**
  - [ ] Restart when a exception occurs
  - [ ] Reconnect when connection is lost
  - [ ] Parsing of Server Errors in case of 501
