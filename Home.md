@@ -9,7 +9,7 @@ The new nakadi-client, based on the [NEW API](https://github.com/zalando/nakadi/
  - [x] Publishing of Events using the Java and or Scala API
  - [x] Subscription of listeners for receiving events using the **Scala** API
  - [ ] Subscription of listeners for receiving events using the **Java** API
- - [x] Unsubscription of listeners using the **Scala** API
+ - [ ] Unsubscription of listeners using the **Scala** API
  - [ ] Unsubscription of listeners using the **Java** API
  - [ ] Restart when a exception occurs
  - [ ] Reconnect when connection is lost
