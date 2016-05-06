@@ -7,7 +7,7 @@
 ---
 
 **Java How to's**
-* How to add the client in your project?
+* How to use it in your project?
  * [[Import it with Maven]]
 * **How to publish an event?**
  * [Define an event](Event-model-in-Java)
