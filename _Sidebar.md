@@ -7,12 +7,12 @@
 ---
 
 **Java How to's**
-
 * [[How to import it with Maven?]]
-* [How to define an event?](Event-model-in-Java)
-* [How to create an event type?](Create-an-event-type-in-Java)
-* [How to publish an event?](Publish-an-event-in-Java)
-* [[How to subscribe to Events?]]
+* **How to publish an event?**
+ * [Define an event](Event-model-in-Java)
+ * [Create an event type](Create-an-event-type-in-Java)
+ * [Publish an event](Publish-an-event-in-Java)
+ * [[How to subscribe to Events?]]
 
 ---
 
