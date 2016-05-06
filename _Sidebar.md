@@ -1,5 +1,3 @@
-**General**
-* [What is missing?](/zalando/nakadi-klients/wiki/Client's-missing-features.)
 
 **Intro**
 * [[Why a client?]]
