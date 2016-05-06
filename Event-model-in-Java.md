@@ -1,6 +1,6 @@
 #### Define your Event model in Java
 These is required to use the built-in deserializer in your Event object:
-* Annotate the constructor with the Jackson `@JsonCreater´. 
+* Annotate the constructor with the Jackson `@JsonCreater`. 
 * Annotate each constructor parameter with `@JsonProperty`.
   
   ---  
