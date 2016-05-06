@@ -1,3 +1,3 @@
-- [[Home]]
-- [Java Guide]() 
-- [Scala Guide]()
+- [[Go to Home]]
+- [Go to Java Guide]() 
+- [Go to Scala Guide]()
