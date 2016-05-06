@@ -1,4 +1,4 @@
-An `EventType` defines the schema and properties for your event, like how nakadi should validate it and enrich its medata fields.  
+An `EventType` defines the schema and properties for your event, like how Nakadi should validate an event and how it should enrich its metadata fields.  
 To create a valid event, your `EventType` needs at satisfy the next requirements:
  1. It **must** contain a `name` field for this event-type.
  1. It **must** contain a `owning_application` field, indicating the owning application.
