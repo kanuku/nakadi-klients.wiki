@@ -1,4 +1,4 @@
-#### Create an Event in Java
+#### Define your Event model in Java
 Before being able to publish your events to nakadi, your `Event` needs to satisfy the next requirements:
 
 1. Extend one of the three possible `Event` interfaces.
