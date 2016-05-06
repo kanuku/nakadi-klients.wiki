@@ -9,7 +9,7 @@ final Client client = new ClientBuilder()//
         .withHost(ClientFactory.host("nakadi.host.de"))//
         .withSecuredConnection(true) // s
         .withVerifiedSslCertificate(true) // You need to import the certificate
-        .withTokenProvider4Java(() -> ClientFactory.getToken())//
+        .withTokenProvider4Java(() -> stupsClient.getToken())//
         .buildJavaClient();
 
 logger.debug(client.getEventTypes().size())
