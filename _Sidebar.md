@@ -16,7 +16,7 @@
  * [Publish an event](Publish-an-event-in-Java)
 * How to subscribe to Events?
  * [Implement the listener](Implement-the-listener-in-Java)
- * [[Register the listener]]
+ * [[Register the listener](Register-the-listener-in-Java)]
 
 
 ---
