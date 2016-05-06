@@ -1,5 +1,5 @@
-#### Define your Event model in Java
-These is required to use the built-in deserializer in your Event object:
+The default serializer in the client makes use of Jackson for serialization and deserialization.
+If you want to use the default serialization logic, then you need to use the Jackson annotation on your Event constructor:
 * Annotate the constructor with the Jackson `@JsonCreater`. 
 * Annotate each constructor parameter with `@JsonProperty`.
   
