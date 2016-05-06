@@ -17,7 +17,8 @@ public class MeetingsEvent implements Event {
     private final String topic;
 
     @JsonCreator
-    public MeetingsEvent(@JsonProperty("date") String date, @JsonProperty("topic") String topic) {
+    public MeetingsEvent(@JsonProperty("date") String date, 
+                        @JsonProperty("topic") String topic) {
         this.date = date;
         this.topic = topic;
     }
