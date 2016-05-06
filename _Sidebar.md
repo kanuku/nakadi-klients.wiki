@@ -12,7 +12,7 @@
  * [Create the client](Create-the-client-in-Java)
 * How to publish an event?
  * [Define an event](Event-model-in-Java)
- * [Create an event type](Create-an-event-type-in-Java)
+ * [Create an event type](Create-an-EventType-in-Java)
  * [Publish an event](Publish-an-event-in-Java)
 * How to subscribe to Events?
  * [Implement the listener](Implement-the-listener-in-Java)
