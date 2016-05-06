@@ -4,6 +4,11 @@
 package ....
 ..
 import org.zalando.nakadi.client.java.Listener;
+import java.util.concurrent.atomic.AtomicLong;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+import org.zalando.nakadi.client.java.ClientError;
+import org.zalando.nakadi.client.java.model.Cursor;
 ....
 public class EventCounterListener implements Listener<MeetingsEvent> {
     private final String id;
