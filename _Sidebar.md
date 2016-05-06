@@ -1,6 +1,6 @@
 
 **Intro**
-* [[Why a client?]]
+* [[Why this client?]]
 * [[Architecture]]
 * [[Clustering]]
 
