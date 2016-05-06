@@ -7,12 +7,16 @@
 ---
 
 **Java How to's**
-* [[How to import it with Maven?]]
+* How to add the client in your project?
+ * [[Import it with Maven]]
 * **How to publish an event?**
  * [Define an event](Event-model-in-Java)
  * [Create an event type](Create-an-event-type-in-Java)
  * [Publish an event](Publish-an-event-in-Java)
- * [[How to subscribe to Events?]]
+* **How to subscribe to Events?**
+ * [[Implement the listener]]
+ * [[Register the listener]]
+
 
 ---
 
