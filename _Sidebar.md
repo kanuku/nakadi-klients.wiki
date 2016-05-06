@@ -1,8 +1,19 @@
-##### How to use the client?
-===============
+**Intro**
+* [[Why a client?]]
+* [[Architecture]]
+* [[Clustering]]
 
-- [[Home]] 
-- [[Gallery]] 
-- [[Plugins]] 
-- [[Tutorials]] 
-- [Examples](http://bl.ocks.org/mbostock)
+**Java How to's**
+
+* [[How to import it with Maven?]]
+* [[How to create an event type?]]
+* [[How to publish an event?]]
+* [[How to subscribe to Events?]]
+
+**Scala How to's**
+
+* [[How to import it with Maven?]]
+* [[How to create an event type?]]
+* [[How to publish an event?]]
+* [[How to subscribe to Events?]]
+
