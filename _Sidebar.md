@@ -4,7 +4,6 @@
 * [[Architecture]]
 * [[Autoscaling]]
 
----
 
 **Java How to's**
 * How to use it in your project?
