@@ -1,5 +1,5 @@
 The default serializer in the client makes use of Jackson for serializing/deserializing json.
-To use this default serialization logic you need to use the Jackson annotations on your Event constructor:
+To use this default serialization logic you need to use the Jackson annotations on your Event model:
 * Annotate the constructor with the Jackson `@JsonCreater`. 
 * Annotate each constructor parameter with `@JsonProperty`.
   
