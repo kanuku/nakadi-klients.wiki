@@ -7,9 +7,9 @@
 ---
 
 **Java How to's**
-* How to use it in your project?
+* *How to use it in your project?*
  * [[Import it with Maven]]
-* **How to publish an event?**
+* *How to publish an event?*
  * [Define an event](Event-model-in-Java)
  * [Create an event type](Create-an-event-type-in-Java)
  * [Publish an event](Publish-an-event-in-Java)
