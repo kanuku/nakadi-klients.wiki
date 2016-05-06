@@ -8,7 +8,7 @@
 
 * [[How to import it with Maven?]]
 * [How to create an event type?](Create-an-event-type-in-Java)
-* [[How to publish an event?]]
+* [How to publish an event?](Publish-an-event-in-Java)
 * [[How to subscribe to Events?]]
 
 **Scala How to's**
