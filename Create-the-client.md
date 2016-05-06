@@ -1,4 +1,9 @@
 ```java
+package ....
+...
+import org.zalando.nakadi.client.utils.ClientBuilder;
+...
+
 
 /**
  * Create client
