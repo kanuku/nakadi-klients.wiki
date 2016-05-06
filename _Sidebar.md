@@ -13,7 +13,7 @@
 
 **Scala How to's**
 
-* [[How to import it with Maven?]]
+* [[How to import it with Sbt?]]
 * [[How to create an event type?]]
 * [[How to publish an event?]]
 * [[How to subscribe to Events?]]
