@@ -44,8 +44,9 @@ public class MeetingsEvent  implements Event {
 
 }
 ```
-
-
+  
+---  
+   
 ###### 2. Create an `EventType` for your `Event`.
 ```java
 ...
@@ -81,7 +82,7 @@ EventTypeStatistics statistics = null;
 EventType eventType = new EventType(eventTypeName, owningApplication, category, validationStrategies, 
   enrichmentStrategies,  partitionStrategy,  eventTypeSchema,  dataKeyFields, partitionKeyFields,  statistics);
 ```
-
+---
 ###### 3. Create the new EventType on Nakadi.
 ```java
 ...
