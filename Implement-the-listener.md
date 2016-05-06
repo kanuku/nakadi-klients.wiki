@@ -35,9 +35,11 @@ public class EventCounterListener implements Listener<MeetingsEvent> {
 
     @Override
     public void onError(String eventUrl, java.util.Optional<ClientError> error) {
-        // TODO Auto-generated method stub
+        if (error.isPresent()) {
+            ClientError clientError = error.get();
+            log.error("An error occurred" + clientError.getMsg());
+        }
 
     }
-
 }
 ```
