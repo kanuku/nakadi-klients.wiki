@@ -12,7 +12,12 @@ Before being able to publish your events to nakadi, your `Event` needs to satisf
  1. The `category` of this event-type.
  1. The json-schema, defining the structure of your event.
 
-###### 1. Create the event Model
+
+1. Create this new event-type on Nakadi.
+  
+---  
+  
+###### 1. Create your `Event` Model
 ```java
 import org.zalando.nakadi.client.java.model.Event;
 
@@ -39,20 +44,23 @@ public class MeetingsEvent  implements Event {
 
 }
 ```
-###### 2. Define the Json schema
-```java
-String schema = " { 'properties': { 'date': { 'type': 'string' }, 'topic': { 'type': 'string'} } }".replaceAll("'", "\"");
-```
 
-###### 3. Define the EventType for Nakadi
+
+###### 2. Create an `EventType` for your `Event`.
 ```java
 ...
 //Java models resides in the Java package
 import org.zalando.nakadi.client.java.enumerator.*;
 import org.zalando.nakadi.client.java.model.*;
 ...
-// Create an event
-//We need to create an eventType(a topic), where listeners can subscribe to, to get our published events.
+
+// Define json-schema
+
+String schema = "{'properties':{'date':{'type':'string'},'topic':{'type':'string'}}}".replaceAll("'", "\"");
+
+
+// Fill in the necessary parameters for your EventType
+
 String eventTypeName = "DE.ZALANDO.LOGISTICS.MASS.ITEM-SERVICE.ITEM-CREATION";
 String owningApplication = "logistics-item-service";
 EventTypeCategory category = EventTypeCategory.UNDEFINED;
@@ -67,11 +75,14 @@ List<String> partitionKeyFields = Lists.newArrayList("date", "topic");
 EventTypeStatistics statistics = null;
 
 
+
+// Create the eventType
+
 EventType eventType = new EventType(eventTypeName, owningApplication, category, validationStrategies, 
   enrichmentStrategies,  partitionStrategy,  eventTypeSchema,  dataKeyFields, partitionKeyFields,  statistics);
 ```
 
-###### 4. Create the EventType on Nakadi
+###### 3. Create the new EventType on Nakadi.
 ```java
 ...
 //Java model resides in the Java package
