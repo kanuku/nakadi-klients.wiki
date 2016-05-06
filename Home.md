@@ -13,7 +13,7 @@ The new nakadi-client, based on the [NEW API](https://github.com/zalando/nakadi/
  - [ ] Unsubscription of listeners using the **Java** API.
  - [ ] Reconnect when connection is lost.
  - [ ] Parsing of Server Errors in case of 501.
- - [ ] Scales dynamically with help of the clustering [Partitioned](https://github.com/zalando/partitioned) library.
+ - [ ] Scale dynamically with help of the clustering [Partitioned](https://github.com/zalando/partitioned) library.
 
 
 
