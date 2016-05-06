@@ -1,14 +1,16 @@
 #### Define your Event model in Java
-
+Requirements to use the built-in deserializer:
+* Annotate the constructor with the Jackson `@JsonCreater´. 
+* Annotate each constructor parameter with `@JsonProperty`.
   
-###### 1. Create your `Event` Model
+###### Create your `Event` Model
 ```java
 import org.zalando.nakadi.client.java.model.Event;
 
 import com.fasterxml.jackson.annotation.JsonCreator;
 import com.fasterxml.jackson.annotation.JsonProperty;
 
-public class MeetingsEvent  implements Event {
+public class MeetingsEvent implements Event {
     private final String date;
     private final String topic;
 
