@@ -1,4 +1,4 @@
-After creation of an event-type, as described [here](), you can publish an event using the 
+After creation of an event-type, as described [here](Create-an-event-type-in-Java), you can publish an event using the 
 
 ```java
 //Create an instance of your event.
