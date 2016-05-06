@@ -23,8 +23,6 @@
 
 **Scala How to's**
 
-
-**Java How to's**
 * How to use it in your project?
  * [[Import it with Sbt]]
  * [Create the client](Create-the-client-in-Scala)
