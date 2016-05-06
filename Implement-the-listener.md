@@ -1,7 +1,11 @@
 
 
 ```java
-public class EventCounterListener implements org.zalando.nakadi.client.java.Listener<MeetingsEvent> {
+package ....
+..
+import org.zalando.nakadi.client.java.Listener;
+....
+public class EventCounterListener implements Listener<MeetingsEvent> {
     private final String id;
     private AtomicLong eventCount = new AtomicLong(0);
 
