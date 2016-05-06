@@ -2,7 +2,7 @@
 **Intro**
 * [[Why this client?]]
 * [[Architecture]]
-* [[Clustering]]
+* [[Autoscaling]]
 
 **Java How to's**
 
