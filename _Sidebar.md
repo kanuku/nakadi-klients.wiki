@@ -24,14 +24,14 @@
 
  1. How to use it in your project?
   * [Import with Sbt](Import-the-client-with-Sbt)
-  * [Create the client](Create-the-client-in-Scala)
+  * [Initialize the client](Initialize-the-client-in-Scala)  
  1. How to publish an event?
-  * [Define an event](Event-model-in-Scala)
-  * [Create an event type](Create-an-EventType-in-Scala)
-  * [Publish an event](Publish-an-event-in-Scala)
+  * [Define an event](Event-model-in-Java)
+  * [Create an event type](Create-an-EventType-in-Java)
+  * [Publish an event](Publish-an-event-in-Java)  
  1. How to subscribe to Events?
-  * [Implement the listener](Implement-the-listener-in-Scala)
-  * [Register the listener](Register-the-listener-in-Scala)
+  * [Implement the listener](Implement-the-listener-in-Java)
+  * [Register the listener](Register-the-listener-in-Java)
 
 
 
