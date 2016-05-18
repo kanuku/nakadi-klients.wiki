@@ -7,7 +7,7 @@
 
 **Java How to's**  
  1. How to use it in your project?
-  * [Importing with Maven](/Import-the-client-with-Maven)
+  * [Import with Maven](/Import-the-client-with-Maven)
   * [Initialize the client](Create-the-client-in-Java)  
  1. How to publish an event?
   * [Define an event](Event-model-in-Java)
