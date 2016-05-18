@@ -6,14 +6,14 @@
 
 
 **Java How to's**
-* How to use it in your project?
+1. How to use it in your project?
  * [[Import it with Maven]]
  * [Initialize the client](Create-the-client-in-Java)
-* How to publish an event?
+1. How to publish an event?
  * [Define an event](Event-model-in-Java)
  * [Create an event type](Create-an-EventType-in-Java)
  * [Publish an event](Publish-an-event-in-Java)
-* How to subscribe to Events?
+1. How to subscribe to Events?
  * [Implement the listener](Implement-the-listener-in-Java)
  * [Register the listener](Register-the-listener-in-Java)
 
