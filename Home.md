@@ -1,7 +1,9 @@
 #### Welcome to the new Nakadi-client.
 
 The new nakadi-client for the [new Nakadi API](https://github.com/zalando/nakadi/blob/nakadi-jvm/api/nakadi-event-bus-api.yaml), see branch `nakadi-jvm`, handles the communication for your application with the Nakadi appliance.  
+
 ---  
+
 ###### What does the current Nakadi Client already supports?
  - [x] HTTPS connection with Nakadi Appliance.
  - [x] Handles Serialization and Deserialization of Events using Java and Scala Api.
@@ -14,7 +16,9 @@ The new nakadi-client for the [new Nakadi API](https://github.com/zalando/nakadi
  - [ ] Reconnect when connection is lost.
  - [ ] Parsing of Server Errors (501).
  - [ ] Auto scaling mechanism & clustering with help of the library [Partitioned](https://github.com/zalando/partitioned) library.  
+
 ---  
+
 ###### Documentation
  - [x] How To's using the **Java** API.
  - [x] How To's using the **Scala** API.
