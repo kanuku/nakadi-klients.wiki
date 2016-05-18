@@ -1,6 +1,6 @@
 
 **Intro**
-* [[Why this client?]]
+* [[Intro]]
 * [[Architecture]]
 * [[Autoscaling]]
 
