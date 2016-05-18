@@ -1,4 +1,4 @@
-#### Receiving events
+##### Receiving events
 To receive events in real-time fashion, the client-api provides an interface that can be used to handle streamed events.
   ---
 ##### How does it works?
