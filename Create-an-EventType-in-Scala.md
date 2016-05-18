@@ -6,7 +6,9 @@ To create a valid event, your `EventType` needs at satisfy the next requirements
  1. It **must** contain a `json-schema` field, matching/defining the structure of your event.
  1. It **must NOT** already exist on nakadi, because then the creation will fail.
 
-
+---  
+   
+###### 1. Create an `EventType` for your `Event`.
 ```scala
 ...
   //Scala models resides in the scala package
@@ -39,6 +41,10 @@ val eventType = new EventType(eventTypeName, owner, category,
     validationStrategies, enrichmentStrategies, Some(partitionStrategy),
     Some(eventTypeSchema), None, Option(paritionKeyFields),
     None)
+```
+---
+###### 2. Create the new EventType on Nakadi.
+```scala
   
   
  // Create the EventType on Nakadi
