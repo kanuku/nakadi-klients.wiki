@@ -1,4 +1,4 @@
-After creation of an event-type, as described [here](Create-an-event-type-in-Java), you can publish an event using the 
+After creating an event-type on Nakadi, you can start publishing the events using the earlier created `EventType`.
 
 ```java
 //Create an instance of your event.
