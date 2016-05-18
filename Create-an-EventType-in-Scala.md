@@ -39,7 +39,8 @@ val eventType = new EventType(eventTypeName, owner, category,
     validationStrategies, enrichmentStrategies, Some(partitionStrategy),
     Some(eventTypeSchema), None, Option(paritionKeyFields),
     None)
-
+  
+  
  // Create the EventType on Nakadi
 client.createEventType(eventType)
 
