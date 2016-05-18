@@ -1,4 +1,4 @@
-The java client use Jackson for serializing/deserializing json content, to use this default serialization logic you need to use the Jackson annotations on your Event model:
+The java client uses Jackson for serializing/deserializing json content, to use this default serialization logic you need to use the Jackson annotations on your Event model:
 * Annotate the constructor with the Jackson `@JsonCreater`. 
 * Annotate each constructor parameter with `@JsonProperty`.
   
