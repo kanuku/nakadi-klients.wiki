@@ -9,13 +9,13 @@ To create a valid event, your `EventType` needs at satisfy the next requirements
 
 ```scala
 ...
-//Scala models resides in the scala package
+  //Scala models resides in the scala package
 import org.zalando.nakadi.client.scala.model._
 ...
 
 
-// Define json-schema
-  val schema: String = """
+  // Define json-schema
+val schema: String = """
     { 
       'properties': 
       { 
@@ -25,15 +25,15 @@ import org.zalando.nakadi.client.scala.model._
     }""".replaceAll("'", "\"")
 
 
-// Create the eventType
-  val eventTypeSchema = new EventTypeSchema(SchemaType.JSON, schema)
-  val eventTypeName = "Event-example-with-0-messages"
-  val owner = "team-laas"
-  val category = EventTypeCategory.UNDEFINED 
-  val validationStrategies = None 
-  val enrichmentStrategies = Nil
-  val partitionStrategy = PartitionStrategy.RANDOM
-  def paritionKeyFields() = List("date", "topic")
+  // Create the eventType
+val eventTypeSchema = new EventTypeSchema(SchemaType.JSON, schema)
+val eventTypeName = "Event-example-with-0-messages"
+val owner = "team-laas"
+val category = EventTypeCategory.UNDEFINED 
+val validationStrategies = None 
+val enrichmentStrategies = Nil
+val partitionStrategy = PartitionStrategy.RANDOM
+val paritionKeyFields = List("date", "topic")
 
  val eventType = new EventType(eventTypeName, owner, category, validationStrategies,
     enrichmentStrategies, partitionStrategy), eventTypeSchema), None, paritionKeyFields()), None)
