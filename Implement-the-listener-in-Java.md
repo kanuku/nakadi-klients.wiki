@@ -1,5 +1,5 @@
 ##### Receiving events
-To receive events in real-time fashion, the client-api provides an interface that can be used to handle streamed events.
+To receive events in real-time fashion, the client-api provides an interface that can be used to received streamed events from the client.
   ---
 ##### How does it works?
 One needs to implement [this]() interface and register the instance with the client in order to receive events from the client.  
