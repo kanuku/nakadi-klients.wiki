@@ -48,10 +48,6 @@ EventType eventType = new EventType(eventTypeName, owningApplication, category, 
 ---
 ###### 2. Create the new EventType on Nakadi.
 ```java
-...
-//Java model resides in the Java package
-import org.zalando.nakadi.client.java.Client;
-...
 
 Future<Void> result = client.createEventType(eventType);
 result.get(); //Await completion
