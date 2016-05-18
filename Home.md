@@ -1,6 +1,6 @@
 #### Welcome to the new Nakadi-client.
 
-The new nakadi-client, based on the [NEW API](https://github.com/zalando/nakadi/blob/nakadi-jvm/api/nakadi-event-bus-api.yaml) has been implemented to handle the communication for with the Nakadi appliance.
+The new nakadi-client, is on the [NEW API](https://github.com/zalando/nakadi/blob/nakadi-jvm/api/nakadi-event-bus-api.yaml)(`nakadi-jvm`) and has been implemented to handle the communication for with the Nakadi appliance.
 
 ###### What does the current Nakadi Client already supports?
  - [x] HTTPS connection with Nakadi Appliance.
