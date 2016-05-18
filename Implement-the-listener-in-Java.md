@@ -1,6 +1,3 @@
-##### Receiving events
-
-
 ```java
 package ....
 ..
