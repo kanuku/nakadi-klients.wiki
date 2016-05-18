@@ -23,4 +23,5 @@ The new nakadi-client for the [new Nakadi API](https://github.com/zalando/nakadi
  - [x] Use the **Java** API.
  - [x] Use the **Scala** API.  
  - [ ] Use the [Partitioned](https://github.com/zalando/partitioned) library.
+ - [ ] Use other examples.
 
