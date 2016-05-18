@@ -19,7 +19,8 @@ The new nakadi-client for the [new Nakadi API](https://github.com/zalando/nakadi
 
 ---  
 
-###### Documentation
- - [x] How To's using the **Java** API.
- - [x] How To's using the **Scala** API.
- - [ ] How To's using the [Partitioned](https://github.com/zalando/partitioned) library.  
+###### How to's
+ - [x] Use the **Java** API.
+ - [x] Use the **Scala** API.  
+ - [ ] Use the [Partitioned](https://github.com/zalando/partitioned) library.
+
