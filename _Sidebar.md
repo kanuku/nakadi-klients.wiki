@@ -5,17 +5,17 @@
 * [[Autoscaling]]
 
 
-**Java How to's**
-1. How to use it in your project?
- * [[Import it with Maven]]
- * [Initialize the client](Create-the-client-in-Java)
-1. How to publish an event?
- * [Define an event](Event-model-in-Java)
- * [Create an event type](Create-an-EventType-in-Java)
- * [Publish an event](Publish-an-event-in-Java)
-1. How to subscribe to Events?
- * [Implement the listener](Implement-the-listener-in-Java)
- * [Register the listener](Register-the-listener-in-Java)
+**Java How to's**  
+ 1. How to use it in your project?
+  * [[Import it with Maven]]
+  * [Initialize the client](Create-the-client-in-Java)  
+ 1. How to publish an event?
+  * [Define an event](Event-model-in-Java)
+  * [Create an event type](Create-an-EventType-in-Java)
+  * [Publish an event](Publish-an-event-in-Java)  
+ 1. How to subscribe to Events?
+  * [Implement the listener](Implement-the-listener-in-Java)
+  * [Register the listener](Register-the-listener-in-Java)
 
 
 
