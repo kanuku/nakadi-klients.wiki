@@ -1,3 +1,1 @@
-- [Go to Home](Home)
-- [Go to Java Guide]() 
-- [Go to Scala Guide]()
+- [Home](Home)
