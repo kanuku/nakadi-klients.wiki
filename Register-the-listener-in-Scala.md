@@ -1,4 +1,4 @@
-´´´scala
+```scala
 
  /**
    * Initialize our Listener
@@ -30,4 +30,4 @@
 
   val eventTypeName = "MeetingsEvent-example-E"
   val result = client.subscribe(eventTypeName, parameters, listener)
-´´´
+```
