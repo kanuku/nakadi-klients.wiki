@@ -23,7 +23,7 @@
 **Scala How to's**
 
  1. How to use it in your project?
-  * [[Import it with Sbt]]
+  * [Import with Sbt](Import-the-client-with-Sbt)
   * [Create the client](Create-the-client-in-Scala)
  1. How to publish an event?
   * [Define an event](Event-model-in-Scala)
