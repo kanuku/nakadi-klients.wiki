@@ -6,3 +6,24 @@ To create a valid event, your `EventType` needs at satisfy the next requirements
  1. It **must** contain a `json-schema` field, matching/defining the structure of your event.
  1. It **must NOT** already exist on nakadi, because then the creation will fail.
 
+
+```scala
+...
+//Scala models resides in the scala package
+import org.zalando.nakadi.client.scala.model._
+...
+
+
+// Define json-schema
+
+  val schema: String = """
+    { 
+      'properties': 
+      { 
+        'date': { 'type': 'string' }, 
+        'topic': { 'type': 'string'}  
+      } 
+    }""".replaceAll("'", "\"")
+
+
+```
