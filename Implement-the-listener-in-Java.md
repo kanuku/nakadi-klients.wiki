@@ -6,7 +6,7 @@ One needs to implement [this]() interface and register the instance with the cli
 
 The client then handles the connection, the streaming and the parsing process for you by calling the **onReceive** method of the interface with the successfully streamed values(Events).  
 
-If eventually an error occurs, the client will call the **onError **onError** method of the listener with the error.
+If eventually an error occurs, the client will call the **onError** method of the listener with the error.
 
 ---
 
