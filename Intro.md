@@ -7,7 +7,7 @@
  - [ ] How is the seralization handled for both Java and Scala?
 
 
-
+---
 ### Receiving events
 To receive events in real-time fashion, the client-api provides an interface that can be used to received streamed events from the client.
   ---
