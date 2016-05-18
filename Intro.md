@@ -5,7 +5,7 @@
  - [ ] Where are the Events posted to?
  - [ ] How are the Events retrieved?
  - [ ] How is the seralization handled for both Java and Scala?
- - [ ] How is the auto-scaling handled?
+ - [ ] How does the auto-scaling work?
 
 
 ---
