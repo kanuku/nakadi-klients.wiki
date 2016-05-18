@@ -10,6 +10,9 @@ import org.zalando.nakadi.client.scala.model.Event
 ...
 ...
 ...
-case class MeetingsEvent(date: String, topic: String) extends Event
+case class MeetingsEvent(
+              date: String, 
+              topic: String
+     ) extends Event
 
 ```
