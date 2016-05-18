@@ -35,9 +35,10 @@ val enrichmentStrategies = Nil
 val partitionStrategy = PartitionStrategy.RANDOM
 val paritionKeyFields = List("date", "topic")
 
-val eventType = new EventType(eventTypeName, owner, category, validationStrategies,
-    enrichmentStrategies, partitionStrategy), eventTypeSchema), None, 
-    paritionKeyFields()), None)
+val eventType = new EventType(eventTypeName, owner, category,
+    validationStrategies, enrichmentStrategies, Some(partitionStrategy),
+    Some(eventTypeSchema), None, Option(paritionKeyFields),
+    None)
 
  // Create the EventType on Nakadi
 client.createEventType(eventType)
