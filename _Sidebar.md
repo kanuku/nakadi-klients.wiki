@@ -22,16 +22,16 @@
 
 **Scala How to's**
 
-* How to use it in your project?
- * [[Import it with Sbt]]
- * [Create the client](Create-the-client-in-Scala)
-* How to publish an event?
- * [Define an event](Event-model-in-Scala)
- * [Create an event type](Create-an-EventType-in-Scala)
- * [Publish an event](Publish-an-event-in-Scala)
-* How to subscribe to Events?
- * [Implement the listener](Implement-the-listener-in-Scala)
- * [Register the listener](Register-the-listener-in-Scala)
+ 1. How to use it in your project?
+  * [[Import it with Sbt]]
+  * [Create the client](Create-the-client-in-Scala)
+ 1. How to publish an event?
+  * [Define an event](Event-model-in-Scala)
+  * [Create an event type](Create-an-EventType-in-Scala)
+  * [Publish an event](Publish-an-event-in-Scala)
+ 1. How to subscribe to Events?
+  * [Implement the listener](Implement-the-listener-in-Scala)
+  * [Register the listener](Register-the-listener-in-Scala)
 
 
 
