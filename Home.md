@@ -16,8 +16,3 @@ The new nakadi-client, based on the [NEW API](https://github.com/zalando/nakadi/
  - [ ] Auto scaling mechanism & clustering with help of the library [Partitioned](https://github.com/zalando/partitioned) library.
  - [x] Documentation and How To's with using the **Java** API.
  - [ ] Documentation and How To's with using the **Scala** API.
-
-
-How to use it?
-
-
