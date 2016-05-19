@@ -1,5 +1,5 @@
 
-##### Intro
+##### Table of Content
 * [[Home]]
 * [[Intro]]
 * [[Architecture]]
