@@ -1,5 +1,6 @@
 
 ##### Intro
+* [[Home]]
 * [[Intro]]
 * [[Architecture]]
 * [[Autoscaling]]
