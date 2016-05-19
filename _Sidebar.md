@@ -6,7 +6,7 @@
 * [[Autoscaling]]
 
 
-##### How to (Java)
+##### How to steps(Java)
  1. How to use it in your project?
   * [Import with Maven](Import-the-client-with-Maven)
   * [Initialize the client](Initialize-the-client-in-Java)  
@@ -21,7 +21,7 @@
 
 
 
-##### How to (Scala)
+##### How to steps(Scala)
 
  1. How to use it in your project?
   * [Import with Sbt](Import-the-client-with-Sbt)
