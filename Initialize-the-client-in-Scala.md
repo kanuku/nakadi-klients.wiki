@@ -11,6 +11,6 @@ import org.zalando.nakadi.client.scala.Client; //In Scala package
     .withHost("nakadi-sandbox.nakadi-test.io")
     .withSecuredConnection(true) //s
     .withVerifiedSslCertificate(false) //s
-    .withTokenProvider(ClientFactory.OAuth2Token()) //
+    .withTokenProvider(() => "YOUR TOKEN HERE") //
     .build();
 ```
