@@ -1,5 +1,5 @@
 
-##### Table of Content
+##### TOC
 * [[Home]]
 * [[Intro]]
 * [[Architecture]]
