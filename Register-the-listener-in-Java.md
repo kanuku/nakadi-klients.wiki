@@ -7,7 +7,15 @@
 Listener<MeetingsEvent> listener = new EventCounterListener("Java-Test");
 
 // Create a cursor for partition 0 to start streaming from the beginning(get all available events).
-Cursor cursor = new Cursor("0", "BEGIN");
+		StreamParameters params = new StreamParameters(
+				Optional.of(new Cursor("0", "BEGIN")),
+				Optional.empty(),//batchLimit,
+				Optional.empty(),//streamLimit,
+				Optional.empty(),//batchFlushTimeout,
+				Optional.empty(),//streamTimeout,
+				Optional.empty(),//streamKeepAliveLimit,
+				Optional.empty()//flowId
+				);
 
 
 
@@ -23,7 +31,7 @@ TypeReference<EventStreamBatch<MeetingsEvent>> typeRef = null;
 typeRef =new TypeReference<EventStreamBatch<MeetingsEvent>>() {};
 
 //Register the eventListener
-java.util.concurrent.Future<Void> result = client.subscribe(eventTypeName, java.util.Optional.of(cursor), listener, typeRef);
+java.util.concurrent.Future<Void> result = client.subscribe(eventTypeName, params, listener, typeRef);
 
 result.get();
 
