@@ -1,9 +1,18 @@
 ```java
+package...
+
+import org.zalando.nakadi.client.java.Client;
+import org.zalando.nakadi.client.java.StreamParameters;
+import org.zalando.nakadi.client.java.model.Cursor;
+import org.zalando.nakadi.client.java.model.EventStreamBatch;
+import com.fasterxml.jackson.core.type.TypeReference;
+..
+
+//Initialize client
+final Client client = ....
 
 
-/**
- * Initialize our Listener
- */
+//Initialize our Listener
 Listener<MeetingsEvent> listener = new EventCounterListener("Java-Test");
 
 // Create a cursor for partition 0 to start streaming from the beginning(get all available events).
