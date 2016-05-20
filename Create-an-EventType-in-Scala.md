@@ -35,11 +35,11 @@ val category = EventTypeCategory.UNDEFINED
 val validationStrategies = None 
 val enrichmentStrategies = Nil
 val partitionStrategy = PartitionStrategy.RANDOM
-val paritionKeyFields = List("date", "topic")
+val partitionKeyFields = List("date", "topic")
 
 val eventType = new EventType(eventTypeName, owner, category,
     validationStrategies, enrichmentStrategies, Some(partitionStrategy),
-    Some(eventTypeSchema), None, Option(paritionKeyFields),
+    Some(eventTypeSchema), None, Option(partitionKeyFields),
     None)
 ```
 ---
