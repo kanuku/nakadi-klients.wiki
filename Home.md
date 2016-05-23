@@ -19,6 +19,7 @@ Welcome to the documentation page for the new nakadi-client for the [new Nakadi 
  - [ ] Reconnect when connection is lost.
  - [ ] Parsing of Server Errors (501).
  - [ ] Auto scaling mechanism & clustering with help of the library [Partitioned](https://github.com/zalando/partitioned) library.  
+ - [ ] Document client Certificate validation.
 
 ---  
 
