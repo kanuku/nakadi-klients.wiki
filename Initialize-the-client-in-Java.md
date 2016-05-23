@@ -7,7 +7,7 @@ import org.zalando.nakadi.client.utils.ClientBuilder;
 
 
 final Client client = new ClientBuilder()//
-        .withHost(ClientFactory.host("nakadi.host.de"))//
+        .withHost("nakadi.host.de")//
         .withSecuredConnection(true) // s
         .withVerifiedSslCertificate(true) // You need to import the certificate
         .withTokenProvider4Java(() -> stupsClient.getToken())//
