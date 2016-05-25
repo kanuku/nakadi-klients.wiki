@@ -30,7 +30,7 @@ val schema: String = """
   // Create the eventType
 val eventTypeSchema = new EventTypeSchema(SchemaType.JSON, schema)
 val eventTypeName = "Event-example-with-0-messages"
-val owner = "team-laas"
+val owner = "logistics-item-service"
 val category = EventTypeCategory.UNDEFINED 
 val validationStrategies = None 
 val enrichmentStrategies = Nil
