@@ -1,7 +1,7 @@
 
 # [How to report an issue?](Reporting-issues)
 
-##### TOC
+##### Table of contents
 * [[Home]]
 * [[Intro]]
 * [[Architecture]]
