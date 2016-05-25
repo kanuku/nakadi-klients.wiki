@@ -1,9 +1,12 @@
 
+* [I want to report an issue!!](Reporting-issues)
+
 ##### TOC
 * [[Home]]
 * [[Intro]]
 * [[Architecture]]
 * [[Autoscaling]]
+
 
 
 ##### How to steps(Java)
