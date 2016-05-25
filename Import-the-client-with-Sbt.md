@@ -5,4 +5,4 @@ libraryDependencies += "org.zalando.laas" % "nakadi-clients" % "*version*"
 
 ```
 
-Choose the right ****version**** from [here](https://github.com/zalando/nakadi-klients/releases/).
+Choose the latest ****version**** from [here](https://github.com/zalando/nakadi-klients/releases/).
