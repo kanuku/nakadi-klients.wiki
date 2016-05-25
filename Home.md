@@ -4,6 +4,8 @@ Welcome to the documentation page for the new nakadi-client for the [new Nakadi 
 
 *The Client API is up to date with the Nakadi API [here](https://github.com/zalando/nakadi/tree/nakadi-jvm/api) commit* **7839be3**.
 
+
+### [How to report an issue?](Reporting-issues)
 ---  
 
 ###### What does the current Nakadi Client already supports?
