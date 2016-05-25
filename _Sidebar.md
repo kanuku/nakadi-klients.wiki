@@ -1,5 +1,5 @@
 
-* [I want to report an issue!!](Reporting-issues)
+#### [I want to report an issue!!](Reporting-issues)
 
 ##### TOC
 * [[Home]]
