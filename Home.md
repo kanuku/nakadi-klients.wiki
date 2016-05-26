@@ -1,6 +1,6 @@
-#### Welcome
+#### New Nakadi Client
 
-Welcome to the documentation page for the new nakadi-client for the [new Nakadi API](https://github.com/zalando/nakadi/blob/nakadi-jvm/api/nakadi-event-bus-api.yaml), see branch `nakadi-jvm`, handles the communication for your application with the Nakadi appliance.  
+Welcome to the documentation page for the new nakadi-client for the [new Nakadi API](https://github.com/zalando/nakadi/blob/nakadi-jvm/api/nakadi-event-bus-api.yaml)(branch: `nakadi-jvm`). The nakadi-cllient handles the communication for your application with the Nakadi appliance. 
 
 *The Client API is up to date with the Nakadi API [here](https://github.com/zalando/nakadi/tree/nakadi-jvm/api) commit* **7839be3**.
 
