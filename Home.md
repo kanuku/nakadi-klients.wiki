@@ -15,7 +15,7 @@ Welcome to the documentation page for the new nakadi-client for the [new Nakadi 
  - [x] Publishing of Events using the Java and or Scala API.
  - [x] Subscription of listeners for receiving events using the **Scala** API.
  - [x] Subscription of listeners for receiving events using the **Java** API.
- - [ ] Unsubscription of listeners using the **Scala** API.
+ - [x] Unsubscription of listeners using the **Scala** API.
  - [ ] Unsubscription of listeners using the **Java** API.
  - [ ] Generation of `eid` field.
  - [ ] Reconnect when connection is lost.
