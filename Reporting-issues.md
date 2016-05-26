@@ -1,5 +1,6 @@
 You would like to report an issue that you found when using the client?
 Please provide the following information when available:  
+ 1. `Client version` version: 2.0.0-pre-alpha.1
  1. `Environment`, **not the url*, just the name: sandboxed, release, live, local.   
  1. `Description` of the problem.
  1. The `Event-type` json payload.
@@ -9,14 +10,15 @@ Please provide the following information when available:
 Copy the [template](#Template).  
 
 ### **Example:**  
-**Environment**
-local docker image
 
-**Description**  
-Houston i have a problem!
+**Client version**: 2.0.0-pre-alpha.1  
+
+**Environment**: local docker image
+
+**Description**: Houston i have a problem!
 
 
-**Event-type**  
+**Event-type**:  
 ```json
 {
   "name": "Example-unique-million-messages",
@@ -36,13 +38,13 @@ Houston i have a problem!
 }
 ```  
 
-**Event**  
+**Event**:  
 ```json
 [{"date":"2016-04-28T13:28:15+00:00","topic":"Hackaton165"}]
 
 ```
 
-**Error**
+**Error**:
 ```
 {"type":"http://httpstatus.es/409","title":"Conflict","status":409,"detail":"EventType Example-unique-million-messages already exists."}%
 ```
