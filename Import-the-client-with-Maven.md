@@ -1,7 +1,7 @@
 ```xml
   <dependency>
-    <groupId>org.zalando.laas</groupId>
-    <artifactId>nakadi-clients</artifactId>
+    <groupId>org.zalando.nakadi</groupId>
+    <artifactId>nakadi-klients</artifactId>
     <version> *version* </version>
   </dependency>
 ```
