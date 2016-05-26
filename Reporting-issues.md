@@ -14,7 +14,7 @@ Please provide the following information when available:
 
 **Environment**: local docker image
 
-**Description**: I Can't create an event!!!
+**Description**: Can't create an event, see error!!!
 
 
 **Event-type**:  
