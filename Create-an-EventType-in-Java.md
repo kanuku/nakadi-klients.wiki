@@ -33,7 +33,7 @@ List<EventEnrichmentStrategy> enrichmentStrategies = Lists.newArrayList();
 PartitionStrategy partitionStrategy = PartitionStrategy.RANDOM;
 
 
-EventTypeSchema eventTypeSchema = new EventTypeSchema(SchemaType.JSON, schema)
+EventTypeSchema eventTypeSchema = new EventTypeSchema(SchemaType.JSON, schema);
 List<String> dataKeyFields = null;
 List<String> partitionKeyFields = Lists.newArrayList("date", "topic");
 EventTypeStatistics statistics = null;
