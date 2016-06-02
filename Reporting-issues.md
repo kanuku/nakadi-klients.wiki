@@ -9,7 +9,7 @@ Please provide the following information when available:
  
 
 ### **Example:**  
-
+** Client Type **: Java
 **Client version**: 2.0.0-pre-alpha.1  
 
 **Environment**: local docker image
