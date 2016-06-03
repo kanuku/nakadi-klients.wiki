@@ -6,7 +6,7 @@
 * [[Intro]]
 * [[Architecture]]
 * [[Autoscaling]]
-
+* [[Navigation]]
 
 
 ##### How to steps(Java)
