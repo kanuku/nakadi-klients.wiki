@@ -10,7 +10,7 @@
 
 ---
 ### Receiving events
-To receive events in real-time fashion, the client-api provides an interface that can be used to received streamed events from the client.
+Receiving events with the nakadi client is easy. One needs to implement a Listener and subscribe the listener to a certain event-type. By subscribing to an event-type, the nakadi-client connects to the Nakadi appliance and starts stream events from it. Those events are then passed to the registered listener.
   
 ##### How does it works?
 One needs to implement [this]() interface and register the instance with the client in order to receive events from the client.  
