@@ -26,6 +26,13 @@ class EventCounterListener(val id: String) extends Listener[MeetingsEvent] {
     log.info("#####################################")
 
   }
+  def onSubscribed(endpoint: String, cursor: Option[Cursor]): Unit = {
+    log.info("########## onSubscribed ############")
+    log.info(s"Endpoint $endpoint")
+    log.info(s"Cursor $cursor")
+    log.info("#####################################")
+
+  }
 }
 
 ```
