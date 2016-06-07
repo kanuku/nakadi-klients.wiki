@@ -18,7 +18,7 @@ Welcome to the documentation page for the new nakadi-client for the [new Nakadi 
  - [x] Unsubscription of listeners using the **Scala** API.
  - [x] Unsubscription of listeners using the **Java** API.
  - [ ] Generation of `eid` field.
- - [ ] Reconnect when connection is lost.
+ - [x] Reconnect when connection is lost.
  - [ ] Parsing of Server Errors (501).
  - [ ] Auto scaling mechanism & clustering with help of the library [Partitioned](https://github.com/zalando/partitioned) library.  
  - [ ] Document client Certificate validation.
