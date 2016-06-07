@@ -15,7 +15,7 @@ class EventCounterListener(val id: String) extends Listener[MeetingsEvent] {
   private var eventCount: AtomicLong = new AtomicLong(0);
 
   def onError(sourceUrl: String, error: Option[ClientError]): Unit = {
-    println("Error %s %s %s".format(sourceUrl,error))
+    println("Error %s %s".format(sourceUrl,error))
   }
 
   def onReceive(sourceUrl: String, cursor: Cursor, events: Seq[MeetingsEvent]): Unit = {
