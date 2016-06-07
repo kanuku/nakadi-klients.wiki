@@ -9,7 +9,7 @@
    * Create the Parameters with the cursor.
    */
 
-  val cursor = Cursor("153000", "BEGIN")
+  val cursor = Cursor("0", "153000")
   val parameters = new StreamParameters( cursor=Some(cursor), batchLimit = Some(200))
 
   /**
