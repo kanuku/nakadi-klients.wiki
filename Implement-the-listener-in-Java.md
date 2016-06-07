@@ -41,10 +41,10 @@ public class EventCounterListener implements Listener<MeetingsEvent> {
     }
 
     public void onSubscribed(String endpoint, Optional<Cursor> cursor) {
-	log.info("########## onSubscribed ############");
+        log.info("########## onSubscribed ############");
         log.info("Endpoint " + endpoint );
         log.info("Cursor " + cursor );
-	log.info("#####################################");
+        log.info("#####################################");
     }
 }
 ```
