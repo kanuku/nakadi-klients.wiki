@@ -1,6 +1,6 @@
 ```xml
   <dependency>
-    <groupId>org.zalando.nakadi</groupId>
+    <groupId>org.zalando.nakadi.client</groupId>
     <artifactId>nakadi-klients</artifactId>
     <version> *version* </version>
   </dependency>
