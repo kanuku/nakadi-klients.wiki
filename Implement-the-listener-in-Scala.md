@@ -21,7 +21,7 @@ class EventCounterListener(val id: String) extends Listener[MeetingsEvent] {
   def onReceive(sourceUrl: String, cursor: Cursor, events: Seq[MeetingsEvent]): Unit = {
     eventCount.addAndGet(events.size.toLong)
     log.info("#####################################")
-    log.info(s"Received " + events.size.toLong)
+    log.info("Received " + events.size.toLong)
     log.info(s"Has a total of $eventCount events")
     log.info("#####################################")
 
