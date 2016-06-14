@@ -15,6 +15,7 @@ Welcome to the documentation page for the new nakadi-client for the [new Nakadi 
  - [x] Unsubscription of listeners using the **Java** API.
  - [ ] Generation of `eid` field.
  - [x] Auto-reconnect when connection is broken/lost.
+ - [X] Keeps track of handled cursors.
  - [ ] Add the `X-Flow-id` to each request.
  - [ ] Parsing of Server Errors (501).
  - [ ] Auto scaling mechanism & clustering with help of the library [Partitioned](https://github.com/zalando/partitioned) library.  
