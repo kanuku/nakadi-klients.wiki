@@ -7,7 +7,6 @@ Welcome to the documentation page for the new nakadi-client for the [new Nakadi 
 ---  
 
 ###### What does the current Nakadi Client already supports?
- - [x] HTTPS connection with Nakadi Appliance.
  - [x] Handles Serialization and Deserialization of Events using Java and Scala Api.
  - [x] Creation of EventTypes on Nakadi using Java and Scala Api.
  - [x] Publishing of Events using the Java and or Scala API.
