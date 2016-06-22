@@ -6,6 +6,7 @@ import org.zalando.nakadi.client.java.StreamParameters;
 import org.zalando.nakadi.client.java.model.Cursor;
 import org.zalando.nakadi.client.java.model.EventStreamBatch;
 import com.fasterxml.jackson.core.type.TypeReference;
+import org.zalando.nakadi.client.java.ClientError;
 ..
 
 //Initialize client
@@ -40,8 +41,9 @@ TypeReference<EventStreamBatch<MeetingsEvent>> typeRef = null;
 typeRef =new TypeReference<EventStreamBatch<MeetingsEvent>>() {};
 
 //Register the eventListener
-java.util.concurrent.Future<Void> result = client.subscribe(eventTypeName, params, listener, typeRef);
-
-result.get();
+Optional<ClientError> result = client.subscribe(eventTypeName, params, listener, typeRef);
+if(result.isPresent){
+  log.error("Could not subscribe, error: ",result.get);
+}
 
 ```
