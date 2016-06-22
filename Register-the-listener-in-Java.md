@@ -42,6 +42,8 @@ typeRef =new TypeReference<EventStreamBatch<MeetingsEvent>>() {};
 
 //Register the eventListener
 Optional<ClientError> result = client.subscribe(eventTypeName, params, listener, typeRef);
+
+
 if(result.isPresent){
   log.error("Could not subscribe, error: ",result.get);
 }
