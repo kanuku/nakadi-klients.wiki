@@ -45,7 +45,7 @@ Optional<ClientError> result = client.subscribe(eventTypeName, params, listener,
 
 
 if(result.isPresent){
-  log.error("Could not subscribe, error: ",result.get);
+  log.error("Could not subscribe, error: ",result.get());
 }
 
 ```
