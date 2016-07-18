@@ -22,7 +22,7 @@ Listener<MeetingsEvent> listener = new EventCounterListener("Java-Test");
 				Optional.empty(),//batchLimit,
 				Optional.empty(),//streamLimit,
 				Optional.empty(),//batchFlushTimeout,
-				Optional.of(0),//streamTimeout,
+				Optional.of(0),//YOU MUST SET streamTimeout=0,
 				Optional.empty(),//streamKeepAliveLimit,
 				Optional.empty()//flowId
 				);
