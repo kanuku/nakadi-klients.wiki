@@ -10,7 +10,9 @@
    */
 
   val cursor = Cursor("0", "153000")
-  val parameters = new StreamParameters( cursor=Some(cursor), batchLimit = Some(200))
+  val parameters = new StreamParameters( cursor=Some(cursor), //
+                   batchLimit = Some(200),//
+                   streamTimeout = Some(0))
 
   /**
    * Create TypeReference for the JacksonObjectMapper
