@@ -7,6 +7,7 @@
 * [[Architecture]]
 * [[Autoscaling]]
 * [[Navigation]]
+* [[Configuring logging with SLF4J]]
 
 
 ##### How to steps(Java)
