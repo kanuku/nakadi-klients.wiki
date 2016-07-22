@@ -26,9 +26,8 @@
     <version>1.7.21</version>
   </dependency>
 
-
-<!-- This way you can select any of its many implementation of your choice. -->
 <!-- In our case we use logback. -->
+<!-- But you can select another SLF4J library. -->
   <dependency>
     <groupId>ch.qos.logback</groupId>
     <artifactId>logback-classic</artifactId>
