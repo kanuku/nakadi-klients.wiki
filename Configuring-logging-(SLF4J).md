@@ -1,12 +1,14 @@
 ### Using spring log4j
+To use a different SLF4J implementation you need to exclude the logback dependency from your dependencies.
+
 ```xml
-<!-- Logging -->
+<!-- Define the SLF4J Implementation you like -->
 <dependency>
    <groupId>org.springframework.boot</groupId>
    <artifactId>spring-boot-starter-log4j2</artifactId>
    <version>${spring.boot.version}</version>
 </dependency>
-<!-- Nakadi -->
+<!-- Exclude the logback libraries -->
 <dependency>
    <artifactId>nakadi-klients</artifactId>
    <version>${nakadi.klients.version}</version>
