@@ -18,11 +18,5 @@ Welcome to the documentation page for the new nakadi-client for the [new Nakadi 
  - [ ] Parsing of Server Errors (501).
  - [ ] Document client Certificate validation.
 
----  
-
-###### How to's
- - [x] Use the **Java** API.
- - [x] Use the **Scala** API.  
- - [ ] Use the [Partitioned](https://github.com/zalando/partitioned) library.
- - [ ] Use other examples.
+--- 
 
