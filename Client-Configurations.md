@@ -1,3 +1,18 @@
+### Client default configurations
+Client has default values for the 
+```scala
+
+//You
+nakadi.client {
+
+     receiveBufferSize = 40960 //Size of the cache for the receiving buffer in bytes
+     retryTimeout = 10 //Retry timeout in case an error occurs 
+}
+
+
+```
+
+
 ### Using spring log4j
 To use a different SLF4J implementation you need to exclude the logback dependency from your dependencies.
 
