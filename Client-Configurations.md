@@ -1,8 +1,10 @@
 ### Client default configurations
-You can change de default values for the `receiveBufferSize` and the `retryTimeout`.
+You can change de default values for the `receiveBufferSize` and the `retryTimeout` adding a file `/src/main/resources/resource.conf` to the project.
 ```scala
-
-//You
+akka {
+  loggers = ["akka.event.slf4j.Slf4jLogger"]
+  loglevel = "DEBUG"
+}
 nakadi.client {
      receiveBufferSize = 40960 //Size of the cache for the receiving buffer in bytes
      retryTimeout = 10 //Retry timeout in case an error occurs 
