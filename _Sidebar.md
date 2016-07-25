@@ -7,7 +7,7 @@
 * [[Architecture]]
 * [[Autoscaling]]
 * [[Navigation]]
-* [[Client-Configurations]]
+* [[Client configurations](Client-configurations)]
 
 
 ##### How to steps(Java)
