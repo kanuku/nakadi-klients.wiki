@@ -1,5 +1,5 @@
 ### Client default configurations
-Client has default values for the 
+You can change de default values for the `receiveBufferSize` and the `retryTimeout`.
 ```scala
 
 //You
