@@ -4,7 +4,6 @@ Client has default values for the
 
 //You
 nakadi.client {
-
      receiveBufferSize = 40960 //Size of the cache for the receiving buffer in bytes
      retryTimeout = 10 //Retry timeout in case an error occurs 
 }
