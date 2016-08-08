@@ -28,16 +28,6 @@ To use a different SLF4J implementation you need to exclude the logback dependen
 <dependency>
    <artifactId>nakadi-klients</artifactId>
    <version>${nakadi.klients.version}</version>
-   <exclusions>
-       <exclusion>
-           <artifactId>logback-core</artifactId>
-           <groupId>ch.qos.logback</groupId>
-       </exclusion>
-       <exclusion>
-           <artifactId>logback-classic</artifactId>
-           <groupId>ch.qos.logback</groupId>
-       </exclusion>
-   </exclusions>
 </dependency>
 
 ```
