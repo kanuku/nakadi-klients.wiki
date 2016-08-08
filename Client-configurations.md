@@ -7,7 +7,7 @@ akka {
 }
 nakadi.client {
      receiveBufferSize = 40960 //Size of the cache for the receiving buffer in bytes
-     retryTimeout = 10 //Retry timeout in case an error occurs 
+     retryTimeout = 10 //Retry timeout(ms) in case an error occurs 
 }
 
 
