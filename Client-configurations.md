@@ -1,5 +1,5 @@
 ### Client default configurations
-You can change de default values for the `receiveBufferSize` and the `retryTimeout` by adding a file `/src/main/resources/resource.conf` to the project.
+You can change de default values for the `receiveBufferSize` and the `retryTimeout` by adding a file `src/main/resources/resource.conf` to the project.
 ```scala
 akka {
   loggers = ["akka.event.slf4j.Slf4jLogger"]
