@@ -24,7 +24,6 @@ To use a different SLF4J implementation you need to exclude the logback dependen
    <artifactId>spring-boot-starter-log4j2</artifactId>
    <version>${spring.boot.version}</version>
 </dependency>
-<!-- Exclude the logback libraries -->
 <dependency>
    <artifactId>nakadi-klients</artifactId>
    <version>${nakadi.klients.version}</version>
