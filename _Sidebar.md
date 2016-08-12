@@ -3,7 +3,7 @@
 
 ##### Table of contents
 * [[Home]]
-* [[Intro](https://pages.github.bus.zalan.do/zalos3/team-laas/process_manager.html)]
+* [[Intro]]
 * [[Architecture]]
 * [[Autoscaling]]
 * [[Navigation]]
