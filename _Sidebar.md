@@ -39,12 +39,3 @@
   * [Publish an event](Publish-an-event-in-Scala)  
 
 
-##### Tested scenario's
- 1. With 1 Million messages of type Event
-  * Send them and receive them in the same order, alternate Stream parameters.
- 1. With 1 Million messages of type BusinessEvent
-  * Send them and receive them in the same order, alternate Stream parameters.
- 1. With 1 Million messages of type DataChangeEvent
-  * Send them and receive them in the same order, alternate Stream parameters.
-
-
