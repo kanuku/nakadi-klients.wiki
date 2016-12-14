@@ -24,10 +24,10 @@ public class EventCounterListener implements Listener<MeetingsEvent> {
     @Override
     public void onReceive(String eventUrl, Cursor cursor, List<MeetingsEvent> events) {
         eventCount.addAndGet(events.size());
-        System.out.println("#####################################");
-        System.out.println("Received " + events.size());
-        System.out.println(String.format("Has a total of %d events", eventCount.get()));
-        System.out.println("#####################################");
+        log.info("#####################################");
+        log.info("Received " + events.size());
+        log.info(String.format("Has a total of %d events", eventCount.get()));
+        log.info("#####################################");
 
     }
 
