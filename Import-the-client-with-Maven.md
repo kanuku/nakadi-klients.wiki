@@ -1,4 +1,4 @@
-*Include this in your models project, if you want to separate your Event Model from the klient*
+*Include this in your models project, if you want to separate your Event Model from the client:*
 ```xml
 <dependency>
   <groupId>org.zalando.nakadi.client</groupId>
@@ -8,7 +8,7 @@
 ```
 
 
-*Include this in your service in order to communicate with Nakadi*
+*Include this in your service in order to communicate with Nakadi:*
 ```xml
   <dependency>
     <groupId>org.zalando.nakadi.client</groupId>
