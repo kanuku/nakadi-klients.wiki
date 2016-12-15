@@ -1,3 +1,15 @@
+**If you would like to keep your Event Model separate from the project, then you can import the api only**
+```xml
+<dependency>
+  <groupId>org.zalando.nakadi.client</groupId>
+  <artifactId>nakadi-klients-api</artifactId>
+  <version> *version* </version>
+</dependency>
+
+```
+
+
+
 ```xml
   <dependency>
     <groupId>org.zalando.nakadi.client</groupId>
