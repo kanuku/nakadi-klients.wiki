@@ -1,15 +1,14 @@
-**If you would like to keep your Event Model separate from the project, then you can import the api only**
+*Include this in your models project, if you want to separate your Event Model from the klient*
 ```xml
 <dependency>
   <groupId>org.zalando.nakadi.client</groupId>
   <artifactId>nakadi-klients-api</artifactId>
   <version> *version* </version>
 </dependency>
-
 ```
 
 
-
+*Include this in your service in order to communicate with Nakadi*
 ```xml
   <dependency>
     <groupId>org.zalando.nakadi.client</groupId>
