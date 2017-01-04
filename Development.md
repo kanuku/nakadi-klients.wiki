@@ -21,7 +21,7 @@ clean test
 
 
 # Second: Cleanup event-types
-sbt --debug -DOAUTH2_ACCESS_TOKENS=$OAUTH_TOKEN \
+sbt -DOAUTH2_ACCESS_TOKENS=$OAUTH_TOKEN \
     -DNAKADI_PORT=443 \
     -DNAKADI_SECURED_CONNECTION=true \
     -DNAKADI_VERIFY_SSL_CERTIFICATE=false \
