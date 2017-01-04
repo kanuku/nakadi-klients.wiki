@@ -9,7 +9,7 @@ Executing `sbt test` will also execute the integration-tests in the it module as
 sbt clean test
 ```
 
-#### Pass in the parameters
+#### Test against staging env
 ```sh
 sbt -DOAUTH2_ACCESS_TOKENS=yourToken \
    -DNAKADI_PORT=443 \
