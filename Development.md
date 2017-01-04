@@ -11,12 +11,22 @@ sbt clean test
 
 #### Test against staging env
 ```sh
+# First run the tests
 sbt -DOAUTH2_ACCESS_TOKENS=yourToken \
    -DNAKADI_PORT=443 \
    -DNAKADI_SECURED_CONNECTION=true \
    -DNAKADI_VERIFY_SSL_CERTIFICATE=false \
    -DNAKADI_HOST=staging.test.zalan.do \
 clean test
+
+
+# Second: Cleanup event-types
+sbt --debug -DOAUTH2_ACCESS_TOKENS=$OAUTH_TOKEN \
+    -DNAKADI_PORT=443 \
+    -DNAKADI_SECURED_CONNECTION=true \
+    -DNAKADI_VERIFY_SSL_CERTIFICATE=false \
+    -DNAKADI_HOST=staging.test.zalan.do \
+it/compile:"run-main CleanupCreatedTestEventTypes"
 ```
 
 
