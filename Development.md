@@ -1,6 +1,27 @@
 
 
+# Testing
+Executing `sbt test` will also execute the integration-tests in the it module as well!
+
+### Pass in the parameters
+```sh
+sbt -DOAUTH2_ACCESS_TOKENS=yourToken \
+   -DNAKADI_PORT=443 \
+   -DNAKADI_SECURED_CONNECTION=true \
+   -DNAKADI_VERIFY_SSL_CERTIFICATE=false \
+   -DNAKADI_HOST=staging.test.zalan.do \
+clean test
+```
+
+
+
 ### Generate coverage report
 ```sh
-sbt clean coverage test coverageReport
+sbt -DOAUTH2_ACCESS_TOKENS=yourToken \
+   -DNAKADI_PORT=443 \
+   -DNAKADI_SECURED_CONNECTION=true \
+   -DNAKADI_VERIFY_SSL_CERTIFICATE=false \
+   -DNAKADI_HOST=staging.test.zalan.do \
+clean coverage test coverageReport
 ```
+
