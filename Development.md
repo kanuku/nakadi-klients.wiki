@@ -3,7 +3,13 @@
 # Testing
 Executing `sbt test` will also execute the integration-tests in the it module as well!
 
-### Pass in the parameters
+
+#### Test against localhost
+```sh
+sbt clean test
+```
+
+#### Pass in the parameters
 ```sh
 sbt -DOAUTH2_ACCESS_TOKENS=yourToken \
    -DNAKADI_PORT=443 \
@@ -15,7 +21,7 @@ clean test
 
 
 
-### Generate coverage report
+#### Generate coverage report
 ```sh
 sbt -DOAUTH2_ACCESS_TOKENS=yourToken \
    -DNAKADI_PORT=443 \
