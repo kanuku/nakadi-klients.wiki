@@ -12,7 +12,7 @@ sbt clean test
 #### Test against staging env
 ```sh
 #######################################
-# First run the tests
+# First: Run the tests
 #######################################
 sbt -DOAUTH2_ACCESS_TOKENS=yourToken \
    -DNAKADI_PORT=443 \
