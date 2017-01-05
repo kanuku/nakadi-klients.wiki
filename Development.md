@@ -14,7 +14,7 @@ sbt clean test
 #######################################
 # First: Run the tests
 #######################################
-sbt -DNAKADI_OAUTH2_TOKEN=yourToken \
+sbt -DNAKADI_OAUTH2_TOKEN=$TOKEN \
    -DNAKADI_PORT=443 \
    -DNAKADI_SECURED_CONNECTION=true \
    -DNAKADI_VERIFY_SSL_CERTIFICATE=false \
