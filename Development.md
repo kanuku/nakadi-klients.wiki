@@ -14,7 +14,7 @@ sbt clean test
 #######################################
 # First: Run the tests
 #######################################
-sbt -DOAUTH2_ACCESS_TOKEN=yourToken \
+sbt -DOAUTH2_TOKEN=yourToken \
    -DNAKADI_PORT=443 \
    -DNAKADI_SECURED_CONNECTION=true \
    -DNAKADI_VERIFY_SSL_CERTIFICATE=false \
@@ -24,7 +24,7 @@ clean test
 #######################################
 # Second: Cleanup event-types
 #######################################
-sbt -DOAUTH2_ACCESS_TOKEN=yourToken \
+sbt -DOAUTH2_TOKEN=yourToken \
     -DNAKADI_PORT=443 \
     -DNAKADI_SECURED_CONNECTION=true \
     -DNAKADI_VERIFY_SSL_CERTIFICATE=false \
@@ -36,7 +36,7 @@ it/compile:"run-main CleanupCreatedTestEventTypes"
 
 #### Generate coverage report
 ```sh
-sbt -DOAUTH2_ACCESS_TOKEN=yourToken \
+sbt -DOAUTH2_TOKEN=yourToken \
    -DNAKADI_PORT=443 \
    -DNAKADI_SECURED_CONNECTION=true \
    -DNAKADI_VERIFY_SSL_CERTIFICATE=false \
