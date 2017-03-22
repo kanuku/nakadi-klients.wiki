@@ -19,7 +19,7 @@
    */
 
   implicit def typeRef: TypeReference[EventStreamBatch[MeetingsEvent]] = new TypeReference[EventStreamBatch[MeetingsEvent]] {}
-  import org.zalando.nakadi.client.scala.model.JacksonJsonMarshaller._
+  import org.zalando.nakadi.client.scala.model.ScalaJacksonJsonMarshaller._
 
   val eventTypeName = "MeetingsEvent-example-E"
   val result = client.subscribe(eventTypeName, parameters, listener)
