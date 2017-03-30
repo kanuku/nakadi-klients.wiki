@@ -15,8 +15,6 @@ Welcome to the documentation page for the new nakadi-client for the [new Nakadi 
  - [x] Unsubscription of listeners using the **Java** API.
  - [x] Auto-reconnect when connection is broken/lost.
  - [X] Keeps track of received and successfully handled (by listener) cursors(In-memory).
- - [ ] Parsing of Server Errors (501).
- - [ ] Document client Certificate validation.
 
 --- 
 
