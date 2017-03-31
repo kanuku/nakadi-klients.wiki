@@ -46,7 +46,7 @@ EventType eventType = new EventType(eventTypeName, owningApplication, category, 
   enrichmentStrategies,  partitionStrategy,  eventTypeSchema,  dataKeyFields, partitionKeyFields,  statistics);
 ```
 ---
-###### 2. Create the new EventType on Nakadi.
+###### 2. Publish the new EventType on Nakadi.
 ```java
 
 Future<Void> result = client.createEventType(eventType);
