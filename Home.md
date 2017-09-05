@@ -1,4 +1,4 @@
-# The Nakadi client has been deprecated
+# The Nakadi Klient has been deprecated
 
 
 #### Nakadi Client
