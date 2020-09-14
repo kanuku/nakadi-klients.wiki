@@ -2,7 +2,7 @@
 
 
 #### Nakadi Client
-Welcome to the documentation page for the new nakadi-client for the [new Nakadi API](https://github.com/zalando/nakadi/blob/nakadi-jvm/api/nakadi-event-bus-api.yaml). 
+Welcome to the documentation page for the new nakadi-client for the Zalando's kafka [new Nakadi API](https://github.com/zalando/nakadi/blob/nakadi-jvm/api/nakadi-event-bus-api.yaml). 
 ##### The present `Nakadi-klient` API has reached a stable state. Changes and features are only accepted if they don't break the current API (backward-compatible).
 
 #### [How to report an issue?](Reporting-issues)
